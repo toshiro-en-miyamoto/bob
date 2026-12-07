@@ -13,7 +13,9 @@ id:: 6ac78d6a-9fc6-49a2-a8e7-4b2d32e62d73
       ```
   - Install the `@ibm/bob` package globally from the public npm registry with your package manager of choice. `npm`, `yarn`, and `pnpm` are supported.
     - ```
-      ~ % npm install -g @ibm/bob
+      ~ % npm install -g npm@latest
+      ~ % npm install --registry=https://registry.npmjs.org/ \
+                      --allow-scripts=@officecli/officecli -g @ibm/bob
       ```
   - For Bob Shell version 2.0.8 or later (installed as `@ibm/bob`), run the uninstall command for your package manager:
     - ```
@@ -27,7 +29,15 @@ id:: 6ac78d6a-9fc6-49a2-a8e7-4b2d32e62d73
   - To update Bob Shell installation:
     - ```
       ~ % npm install -g npm@latest
-      ~ % npm update -g @ibm/bob
+      ~ % npm update --registry=https://registry.npmjs.org/ \
+                     --allow-scripts=@officecli/officecli -g @ibm/bob
+      ```
+  - Check to see if Bob Shell is latest and working:
+    - ```
+      ~ % bob --version
+      2.1.0
+      
+      ~ % bob chat
       ```
 - ## [Authentication](https://bob.ibm.com/docs/shell/getting-started/install-and-setup#authentication)
   - Bob Shell uses the same login entry point as all other Bob clients: `bob.ibm.com/login`. When you first run Bob Shell, or after your session expires, Bob opens your browser to this page.
@@ -37,7 +47,7 @@ id:: 6ac78d6a-9fc6-49a2-a8e7-4b2d32e62d73
       | **SSO / IBMid** | Interactive sessions | Valid IBMid or corporate SSO account, browser access |
       | **API key** | Automation, CI/CD pipelines, non-interactive environments | API key from the Bob web portal, environment variable |
   - ### SSO / IBMid authentication (default)
-    - When Bob Shell needs to authenticate, it opens bob.ibm.com/login in your browser. Enter your IBMid email address and click Continue to be routed to the right identity provider automatically.
+    - When Bob Shell needs to authenticate, it opens `bob.ibm.com/login` in your browser. Enter your IBMid email address and click Continue to be routed to the right identity provider automatically.
       - If your organization has configured SSO, you are redirected to your company's login page.
       - Otherwise, you are redirected to IBMid.
     - After completing authentication in your browser, return to Bob Shell. Your session is established automatically.
@@ -83,13 +93,13 @@ id:: 6ac78d6a-9fc6-49a2-a8e7-4b2d32e62d73
     - Go to [IBM Bob site](https://bob.ibm.com/) and log in.
     - Choose a team if you have one you belong to.
     - Open your subscription instance:
-      - 2026-10-08-22-22-52
+      - ![2026-10-08-22-22-52](../assets/6ac797de-2c1d-4ef3-92db-b449641a7de9.png)
     - Navigate to the API key management section:
-      - 2026-10-08-22-26-15
+      - ![2026-10-08-22-26-15](../assets/6ac7997d-58f2-42cc-be0d-2a084c4a3b3d.png)
     - Create API key:
-      - 2026-10-09-15-31-47
+      - ![2026-10-09-15-31-47](../assets/6ac88a30-2183-4621-b019-779a9fc39e2c.png)
     - On creating an API Key:
-      - 2026-10-09-15-38-18
+      - ![2026-10-09-15-38-18](../assets/6ac88bd8-ca44-4285-968c-0775900f0c39.png)
   - ### Why the inference API key?
     - Prompt to Google Gemini
       - > IBM Bob what can you not do with inference api keys
