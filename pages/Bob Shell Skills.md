@@ -10,9 +10,9 @@ id:: 6b150ea3-6808-4890-8bcc-5e7088137afd
       your-project/
       └── .bob/
           └── skills/
-              ├── /
+              ├── <skill-name>/
               │   └── SKILL.md
-              └── /
+              └── <skill-name>/
                   ├── SKILL.md
                   ├── checklist.md
                   ├── security-guide.md
