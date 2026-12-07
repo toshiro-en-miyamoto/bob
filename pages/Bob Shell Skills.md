@@ -23,7 +23,8 @@ id:: 6b150ea3-6808-4890-8bcc-5e7088137afd
   - Skill location
     - Skills can be defined at two levels:
       - | Skill Location | Scope | Use case |
-        | /.bob/skills/ | Proejct-specific | Workflow unique to this project |
+        | ---- | ---- | ---- |
+        | `<project>/.bob/skills/` | Project-specific | Workflow unique to this project |
         | `~/.bob/skills` | Global | Personal or organization-wide workflows |
     - If both locations contain a skill with same name, the project-level skill takes precedence.
   - Approving skills
