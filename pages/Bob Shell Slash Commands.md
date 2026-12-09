@@ -16,16 +16,12 @@ id:: 6b1512aa-726d-4e94-91ed-118083f37026
       | MCP prompts | Configured MCP servers | Prompts exposed by MCP servers |
 - ## Using Slash Commands
   - Type `/` in Bob Shell to see a unified menu containing the following types of commands:
-    1. **Unified menu**: Built-in commands, MCP prompts, and workflow commands such as `/create-pull-request` appear together:
-      1. ```
-        /mode                 Switch the active mode
-        /compact              Compact the context window
-        /create-pull-request  Create a pull request
-        ```
+    1. **Unified menu**: Built-in commands such as `/compact`, MCP prompts, and workflow commands such as `/create-pull-request` appear together.
     2. **Autocomplete**: Start typing to filter commands (e.g., `/sam` shows `sample-command-name`)
     3. **Fuzzy search**: Find commands even with partial matches
-  - **About modes**
-    - Use /mode to open the mode picker and switch between the built-in Agent, Plan, and Ask modes, or your custom modes. `/mode` does not take an argument, and modes do not appear as separate slash commands. Custom workflow commands cannot change the active mode.
+  - About modes:
+    - Use `/mode` to open the mode picker and switch between the built-in Agent, Plan, and Ask modes, or your custom modes. `/mode` does not take an argument, and modes do not appear as separate slash commands. Custom workflow commands cannot change the active mode.
+    - Since 2.1.0, you can use Shift+Tab to cycle through modes.
   - Slash commands work identically across both Bob Shell and Bob IDE. This means:
     - Commands created in one environment can be used in the other.
     - The same command syntax and behavior applies in both environments.
