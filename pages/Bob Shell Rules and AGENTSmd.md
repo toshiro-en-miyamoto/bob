@@ -21,7 +21,6 @@ id:: 6b1a48db-26e5-407e-8c49-7f05feef2d89
     - Workspace rules can override global rules.
     - ```
       <proejct>/
-      ├── AGENTS.md           # Workspace rule for every mode
       └── .bob/
           ├── rules/              # General rules
           │   └── coding-style.md
@@ -32,11 +31,16 @@ id:: 6b1a48db-26e5-407e-8c49-7f05feef2d89
     - Workspace rules can override global rules.
   - ### Rule Priority
     - Bob Shell combines rule from multiple sources in this order:
-      1. global rules (`~/.bob/rules`)
+      1. global rules
+        1. mode-specific rules (`~/.bob/rules/*.md`)
+        2. README for AI coding agent (`~/.bob/AGENTS.md`)
+        3. general rules (`~/.bob/rules-<mode-slug>/*.md`)
       2. workspace rules
-        1. mode-specific rules (`<project>/.bob/skills/rules-<mode-slug>/*.md`)
-        2. `<project>/AGENTS.md`
-        3. general workspace rules (`<project>/.bob/skills/rules/*.md`)
+        1. mode-specific rules (`<project>/.bob/rules-<mode-slug>/*.md`)
+        2. README for AI coding agent `AGENTS.md`
+          1. project context (in `<project>/`)
+          2. component-specific context (in subdirectories beneath `<project>/`)
+        3. general rules (`<project>/.bob/rules/*.md`)
     - File behvior
       - **Recursive reading**: Bob Shell reads all files in rules directories, including subdirectories
       - **Alphabetical order**: Files process in alphabetical order by filename
