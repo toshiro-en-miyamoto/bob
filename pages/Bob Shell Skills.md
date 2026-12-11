@@ -5,28 +5,35 @@ id:: 6b150ea3-6808-4890-8bcc-5e7088137afd
   - Skills are reusable instruction sets that teach Bob new workflows and specialized tasks. They are recipes that Bob follows to complete specific types of work in a consistent, repeatable manner.
 - ## Creating a Skill
   - Create a folder inside `.bob/skills/` in your project root, or use `~/.bob/skills/` for global skills.
-  - Add a `SKILL.md` file inside that folder.
-    - ```
-      your-project/
-      └── .bob/
-          └── skills/
-              ├── <skill-name>/
-              │   └── SKILL.md
-              └── <skill-name>/
-                  ├── SKILL.md
-                  ├── checklist.md
-                  ├── security-guide.md
-                  └── scripts/
-                      ├── analyze.sh
-                      └── report-generator.py
-      ```
-  - Skill location
-    - Skills can be defined at two levels:
-      - | Skill Location | Scope | Use case |
-        | ---- | ---- | ---- |
-        | `<project>/.bob/skills/` | Project-specific | Workflow unique to this project |
-        | `~/.bob/skills` | Global | Personal or organization-wide workflows |
-    - If both locations contain a skill with same name, the project-level skill takes precedence.
+    - If both `<project>/.bob/skills` and `~/.bob/skills/` contain a skill with the same name, the project-level skill takes precedence.
+    - Add a `SKILL.md` file inside that folder. The following diagram shows how project-level skills can be deployed:
+      - ```
+        <project>/
+        └── .bob/
+            └── skills/
+                ├── <skill-name>/
+                │   └── SKILL.md
+                └── <skill-name>/
+                    ├── SKILL.md
+                    ├── checklist.md
+                    ├── security-guide.md
+                    └── scripts/
+                        ├── analyze.sh
+                        └── report-generator.py
+        ```
+    - Use the list picker `$` in the Bob Shell prompt to list skills:
+      - ```
+        Skills:
+          NAME               DESCRIPTION                                LOCATION
+        ❯ $roll-dice         Roll dice using a random number generato…  global
+          $create-skill      Guide for creating a new Bob skill (SKIL…  built-in
+          $create-mode       Guide for creating a new custom Bob mode…  built-in
+          $configure-hooks   Add, update, remove, or troubleshoot Bob…  built-in
+          $configure-mcp     Add a new MCP server or diagnose an exis…  built-in
+          $build-mcp-server  Guide for building a custom MCP server f…  built-in
+          $office-insights   Use when the user wants to read, edit, c…  built-in
+          $init              Analyze codebase and create concise AGEN…  built-in
+        ```
   - Approving skills
     - By default, Bob asks for your permission before activating a skill. This gives you control over when specialized workflows are applied.
     - To skip the approval prompt, add `"skill"` to `approval.allowed_permissions` in your `~/.bob/settings/settings.json`:
