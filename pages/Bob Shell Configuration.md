@@ -3,7 +3,7 @@ id:: 6b1510da-16d1-4414-934e-755b3d60ece0
 - [Configuring Bob Shell](https://bob.ibm.com/docs/shell/configuration/configuring)
   - Bob Shell stores settings in two locations:
     - | Scope | File |
-      | ---- | ---- | ---- |
+      | ---- | ---- |
       | User (all workspaces) | `~/.bob/settings/settings.json` |
       | Project (current workspace) | `<workspace>/.bob/` |
     - CLI flags always override file values for the current session.
