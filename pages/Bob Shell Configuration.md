@@ -5,7 +5,7 @@ id:: 6b1510da-16d1-4414-934e-755b3d60ece0
     - | Scope | File |
       | ---- | ---- |
       | User (all workspaces) | `~/.bob/settings/settings.json` |
-      | Project (current workspace) | `<workspace>/.bob/` |
+      | Project (current workspace) | `<workspace>/.bob/settings/settings.json` |
     - CLI flags always override file values for the current session.
     - You can also change settings interactively with the `/settings` slash command inside `bob chat`.
   - Settings (Bob Shell 2.0.6)
