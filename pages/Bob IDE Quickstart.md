@@ -134,7 +134,7 @@ id:: 6ac0b756-2d71-4afd-9933-9dd30e920943
       | **Agent** | When implementing features, fixing bugs, or performing file operations | Full tool access for implementation, debugging, and complex workflows |
   - [Auto-approve](https://bob.ibm.com/docs/ide/features/auto-approving-actions) actions in Bob IDE eliminate repetitive prompts but increase security risks. Learn safe configuration practices for read, write, and execute **permissions**.
     - At the bottom of the chat input field, select the Permissions button, located beside the Mode selector.
-      - 2026-10-04-11-58-54
+      - ![2026-10-04-11-58-54](../assets/6ac1c0ee-f2cb-4b22-b109-51caacf643a2.png)
     - | Available action | Description | Ask | Plan | Agent |
       |---|---| :----: | :----: | :----: |
       | Read | View your file and directory content | ✅ | ✅ | ✅ |
@@ -180,12 +180,12 @@ id:: 6ac0b756-2d71-4afd-9933-9dd30e920943
 - **Tip**: Chat interface and Context window management
   - Bob IDE's [chat interface](https://bob.ibm.com/docs/ide/features/chat-interface) is your primary workspace where you use natural language prompts, slash commands, and auto-approval for AI-assisted coding workflows.
     - At the top of the chat interface
-      - IBM Bob chat A
+      - ![IBM Bob chat A](../assets/6ac2e24f-0f66-428a-a966-6a83aca434cd.png)
       - **Tasks**: Shows another pane that allows you to see all chat history.
       - **New Task**: Create a new chat session.
       - **Budget**: Shows how many coins you have consumed.
     - At the bottom of the chat interface
-      - IBM Bob chat B
+      - ![IBM Bob chat B](../assets/6ac2e367-8edc-4829-ac2e-330f17f9a47d.png)
       - (**recent chat** in the history)
       - (**input field**)
       - **Mode**: Ask, Plan, Agent, and customized modes
@@ -193,7 +193,7 @@ id:: 6ac0b756-2d71-4afd-9933-9dd30e920943
     - Note that Bob uses "*task*" and "*chat session*" interchangeably.
   - Each **task** in the chat panel has a [context window](https://bob.ibm.com/docs/ide/core-concepts/context-window-management), which is the token budget for that conversation thread.
     - When working with a chat session, you can hover over the **token usage indicator** in the top-right of the chat panel to see a breakdown of what is consuming your context window:
-      - token usage indicator
+      - ![token usage indicator](../assets/6ac2e604-bdca-46e1-a4f1-5b26bcdc141e.png)
       - **System prompt**: Bob's core instructions for the session.
       - **Tool definitions**: Built-in tool schemas and connected MCP tool definitions.
       - **MCP Tools**: Instructions and descriptions for tools provided by connected MCP servers.
@@ -204,7 +204,7 @@ id:: 6ac0b756-2d71-4afd-9933-9dd30e920943
       - **Available space**: Remaining free tokens.
     - The following table shows what causes each category to grow:
       - | Token Usage Category | What makes it grow |
-        | ---- | ---- | ---- |
+        | ---- | ---- |
         | **System prompt** | Loaded when the task starts. Stays flat during normal work. |
         | **Tool definitions** | Built-in tool schemas. Set when the task starts. Stays flat during normal work. |
         | **MCP Tools** | Connected MCP servers and enabled tools. Grows when you add servers or tools, not when you send prompts. |
@@ -693,7 +693,7 @@ id:: 6ac0b756-2d71-4afd-9933-9dd30e920943
       | `.dockerignore` | Added `dist-ui` and `ui/node_modules` |
     - **Container is running** — visit **http://localhost:3000** for the React UI and **http://localhost:3000/api/todos** for the API.
     - UI built looks like:
-      - 2026-10-06-16-17-47
+      - ![2026-10-06-16-17-47](../assets/6ac4a09b-b36c-44bb-a8e9-af6a13c77148.png)
   - You may notice that Delete button for each Todo item does not show, so asked Bob why not:
     - > The UI you built does not show the Delete button for each Todo item. Why?
     - Bob answered:
@@ -793,7 +793,7 @@ id:: 6ac0b756-2d71-4afd-9933-9dd30e920943
         - > `http://localhost:3000`
       - The React UI is served from the same port as the API. Each todo now shows a `✕` button on the right; clicking it calls `DELETE /api/todos/:id` and removes the item from the list immediately.
     - UI rebuilt looks like:
-      - Updated UI
+      - ![Updated UI](../assets/6ac58a68-8165-4625-a019-de4e2376bb67.png)
       - The `✕` button on the right of a Todo worked as claimed!
     - Tokens consumed:
       - Total: 30.1k tokens
