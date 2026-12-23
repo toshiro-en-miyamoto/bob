@@ -27,33 +27,39 @@ id:: 6b1512aa-726d-4e94-91ed-118083f37026
     - The same command syntax and behavior applies in both environments.
     - Team-shared commands work consistently regardless of which interface team members use.
 - ## Build-in Commands
-  - Built-in slash commands (Bob Shell v2.0.9)
-    - | Built-in command | Description |
+  - Built-in slash commands (Bob Shell v2.2.0)
+    - | Built-in slash command | Description |
       | ---- | ---- |
-      | `/help` | Or `/`. Show all available slash commands. |
-      | `/clear` | Or `/new`, `/task`. Start a new task. |
-      | `/compact` | Or `/compress`. Intelligently compact the context window to free up space. |
-      | `/copy` | Copy an item from conversation history to the clipboard. |
-      | `/export` | Export the current task to a file in JSON or Markdown format. |
-      | `/editor` | Open the current prompt in your preferred terminal editor. The editor is resolved from `$VISUAL`, `$EDITOR`, or `vi`. When you save and close the editor, the text is loaded back into the prompt. |
-      | `/hooks` | Open the hooks management dialog. The dialog lists all configured global and workspace hooks with their event type, matcher, scope, status, and command. Toggle individual hooks on or off. |
-      | `/mode` | Switch the active mode (opens a picker). |
-      | `/permissions` | Or `/trust`. View and change this folder's trust level. |
-      | `/resume` | Or `/history`. Browse and resume a previous conversation. |
-      | `/settings` | View and edit Bob Shell settings. |
-      | `/mcp` | Manage configured MCP servers. |
-      | `/manage-secrets` | Manage secrets used in MCP server configurations. |
-      | `/processes` | View all running shell processes across tasks. |
-      | `/skills` | Insert a skill reference into the prompt. |
-      | `/init` | Initialize Bob in the current workspace. |
-      | `/status` | Or `/info`. View session status, usage, and version information. |
-      | `/team` | Select a team. Shown only when you have more than one team profile. |
-      | `/vim` | Toggle vim key-binding mode on or off. |
-      | `/terminal-setup` | Configure your terminal for multiline input (Option+Enter). macOS only. |
-      | `/logs` | Open the latest log file with the system viewer. |
-      | `/docs` | Open Bob Shell documentation in your browser. |
-      | `/bug` | Submit a bug report. |
-      | `/exit` | Or `/quit`, `/close`. Exit the CLI. |
+      | `/help` | Show all available commands |
+      | `/hooks` | Manage configured hooks |
+      | `/init` | Analyze codebase and create concise AGENTS.md files for AI assistants |
+      | `/clear` | Start a new task |
+      | `/copy` | Copy an item from conversation history to the clipboard |
+      | `/compact` | Compact conversation context |
+      | `/undo` | Undo your last prompt and the file changes made since |
+      | `/rollback` | Roll back the conversation to an earlier prompt |
+      | `/exit` | Exit the CLI |
+      | `/export` | Export the current task to a file in JSON or Markdown format |
+      | `/resume` | Browse and resume previous conversations |
+      | `/team` | Select team |
+      | `/manage-secrets` | Manage secrets for MCP configurations |
+      | `/processes` | View all running Shell processes across tasks |
+      | `/mcp` | Manage configured MCP servers |
+      | `/mode` | Switch the active mode |
+      | `/editor` | Set external editor preference |
+      | `/vim` | Toggle vim key-binding mode on/off |
+      | `/skills` | Insert a skill reference into the prompt |
+      | `/status` | View Bob Shell task status, along with usage and version information |
+      | `/login` | Login to your Bob account using browser or API key |
+      | `/docs` | Open Bob Shell documentation in your browser |
+      | `/logs` | Open the latest log file with system viewer |
+      | `/bug` | Submit a bug report |
+      | `/settings` | View and edit Bob Shell settings |
+      | `/permissions` | View and change this folder's trust level |
+      | `/sandbox` | Manage sandbox network allowlist and domain settings |
+      | `/terminal-setup` | Configure your terminal for multiline input (Option+Enter) |
+      | `/logout` | Logout from your Bob account |
+      | `/review` | Review your branch and uncommitted changes against the remote |
   - `/manage-secrets` command allows you store sensitive values (such as API keys) and reference them in MCP server configurations without hardcoding them.
     - | Subcommand | Usage | Description |
       | ---- | ---- | ---- |
