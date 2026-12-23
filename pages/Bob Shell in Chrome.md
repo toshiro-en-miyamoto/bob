@@ -16,18 +16,18 @@ id:: 6b2a10d9-fd27-4f51-adc5-c014bab89b88
           "mcpServers": {
             "playwright": {
               "command": "npx",
-              "args": ["-y", @playwright/mcp@latest", "--extension"]
+              "args": ["-y", "@playwright/mcp@latest", "--extension"]
             }
           }
         }
         ```
     - Note: If you previously added `chrome-devtools` to `mcp.json`, remove or comment it out so Bob Shell doesn't confuse the two browser toolsets.)
-  - 3. Connect and Select Your Tabs
+  - ### Connect and Select Your Tabs
     1. Restart bob in your side-panel terminal so it loads the new MCP server.
     2. Run `/mcp` inside Bob Shell to verify `playwright` is listed and connected.
     3. Ask Bob Shell to perform a browser action—for example:"Take a snapshot of my open page and summarize the main points."
     4. Chrome will automatically open a Connect approval page. Select the specific tabs (or tab group) you want Bob Shell to control and click Allow.
-  - Optional: Skip the Approval Prompt with an Extension Token
+  - ### Optional: Skip the Approval Prompt with an Extension Token
     - If you don't want Chrome to ask for permission every time you start a new Bob Shell session, you can bind them with a profile token:
       1. Click the Playwright Extension icon in Chrome's toolbar to open its status page.
       2. Copy the `PLAYWRIGHT_MCP_EXTENSION_TOKEN` string shown on that page.
